@@ -1,6 +1,6 @@
 name: apiverve_vowelcounter
 description: "Vowel Counter analyzes text to count vowels and consonants, providing detailed breakdowns and percentages for linguistic analysis."
-version: 1.2.7
+version: 1.2.8
 homepage: https://apiverve.com/marketplace/vowelcounter?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/vowelcounter-api/tree/main/dart
 
